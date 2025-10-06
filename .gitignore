@@ -2,3 +2,4 @@ node_modules/
 android/build/
 ios/build/
 *.log
+android/openjdk-11+28_linux-x64_bin.tar.gz
