@@ -1,0 +1,25 @@
+{
+  "cli": {
+    "version": ">= 3.16.0"
+  },
+  "build": {
+    "preview": {
+      "android": {
+        "buildType": "apk",
+        "gradleCommand": ":app:assembleRelease",
+        "applicationArchivePath": "android/app/build/outputs/apk/release/app-release.apk"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle",
+        "gradleCommand": ":app:bundleRelease",
+        "env": {
+          "EXPO_USE_HERMES": "1",
+          "EXPO_ANDROID_PROGUARD_ENABLED": "true"
+        },
+        "applicationArchivePath": "android/app/build/outputs/bundle/release/app-release.aab"
+      }
+    }
+  }
+}

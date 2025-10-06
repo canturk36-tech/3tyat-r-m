@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "3T YATIRIM",
+    "slug": "tradetracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.canturk36.tradetracker"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.canturk36.tradetracker"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "79ade76b-5f59-427d-8407-b7ebfd0543b5"
+      }
+    }
+  }
+}
